@@ -7,6 +7,11 @@ local ns = select(2, ...)
 -- release notes.
 ---@type { version: string, notes: string }[]
 ns.changelog = {
+  { version = "12.1.7-r1", notes = [==[
+### Maintenance
+- bump Interface to 120107 (12.1.7) (#144)
+
+]==] },
   { version = "12.1.5-r2", notes = [==[
 ### Refactoring
 - use C_SpecializationInfo and drop dead GetSpellInfo fallbacks (#143)
